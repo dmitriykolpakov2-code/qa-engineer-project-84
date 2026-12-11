@@ -2,7 +2,7 @@
   environment: |
     ОС: Windows 11
     Браузер: Google Chrome 158.0
-  steps:
+  steps-to-reproduce:
     - Открыть главную страницу магазина
     - Нажать на переключатель языка и выбрать русский (RU)
   actual-result: |
