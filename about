@@ -1,0 +1,12 @@
+---
+
+name: Dmitriy Kolpakov # Ваше имя
+job: QA Engineer
+level: QA junior
+email: di-nice2012@yandex.ru
+description: |
+ Начинаю свой путь в IT.  Мне нравится искать несоответствия, разбираться, как устроены сайты изнутри
+
+ skills: 
+- теория ручного тестирования
+- поиск и описание багов
