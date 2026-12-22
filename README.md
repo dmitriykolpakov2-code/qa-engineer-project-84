@@ -2,27 +2,15 @@
 
 [![hexlet-check](https://github.com/dmitriykolpakov2-code/qa-engineer-project-84/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/dmitriykolpakov2-code/qa-engineer-project-84/actions)
 
-Протестируйте интернет-магазин, и найдите все ошибки
+## Содержание файлов
 
-Учебный проект Хекслета: https://ru.hexlet.io/programs/qa-engineer
-Как это должно работать: https://products-store-ru.hexlet.app
+- `about.yml` — описание профессиональных навыков тестировщика
+- `requirements.yml` — описание функциональных, нефункциональных и неявных требований проекта
+- `test-cases.yml` — подробные тест-кейсы для проведения тестирования
+- `testing-report.yml` — результат прохождения тест-кейсов с отметкой об их успешности или провальности
+- `bugreports.yml` — подробное описание дефектов и шагов по их воспроизведению
+- `regress-report.yml` — отчёт о проведённом регрессионном тестировании и новые баг-репорты
 
-## Стек
-
-- Разное
-
-## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
-```bash
-git clone https://github.com/dmitriykolpakov2-code/qa-engineer-project-84.git
-cd qa-engineer-project-84
-```
-
-## Использование
-
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 
 ---
 
